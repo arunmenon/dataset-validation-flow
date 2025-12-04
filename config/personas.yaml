@@ -1,0 +1,31 @@
+personas:
+  strict_intent:
+    model: gpt-4o-mini
+    system_prompt: "You are a strict intent grader. Respond with JSON only."
+    template: strict_json_generic.txt
+    temperature: 0.0
+  diverse_intent:
+    model: gpt-4o-mini
+    system_prompt: "You are a diverse-but-fair intent grader. Respond with JSON only."
+    template: comparative_divergence.txt
+    temperature: 0.0
+  qa_grounded:
+    model: gpt-4o-mini
+    system_prompt: "You are a grounded QA grader. Respond with JSON only."
+    template: qa_grounded_cot.txt
+    temperature: 0.0
+  comparative:
+    model: gpt-4o-mini
+    system_prompt: "You are a comparative QA grader. Respond with JSON only."
+    template: comparative_divergence.txt
+    temperature: 0.0
+  extraction_guard:
+    model: gpt-4o-mini
+    system_prompt: "You are an extraction grader. Respond with JSON only."
+    template: extraction_json_guard.txt
+    temperature: 0.0
+  code_guard:
+    model: gpt-4o-mini
+    system_prompt: "You are a code-quality grader. Respond with JSON only."
+    template: code_quality_guard.txt
+    temperature: 0.0

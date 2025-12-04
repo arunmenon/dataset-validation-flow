@@ -1,0 +1,22 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Data / artifacts
+data/
+*.index
+
+# Credentials / local config
+.env
+*.jsonl

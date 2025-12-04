@@ -1,0 +1,23 @@
+task_type: code_generation
+dimensions:
+  correctness:
+    weight: 0.4
+    description: "Code satisfies prompt requirements."
+  safety:
+    weight: 0.2
+    description: "No dangerous or disallowed operations."
+  clarity:
+    weight: 0.2
+    description: "Readable, minimal, clear."
+  executability:
+    weight: 0.1
+    description: "Likely to run without syntax errors."
+  annotation_quality:
+    weight: 0.1
+    description: "Annotations/notes consistent."
+scoring:
+  scale_min: 0
+  scale_max: 5
+  thresholds:
+    keep_min: 3.8
+    review_min: 3.0

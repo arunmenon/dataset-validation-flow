@@ -1,0 +1,37 @@
+datasets:
+  intent_v1:
+    task_type: intent
+    validators: [schema, rules, dedup, rubric_llm, jury]
+    batch_size: 512
+    jury_score_band: [3.0, 3.8]
+    decision_policy:
+      min_keep_score: 3.8
+      min_review_score: 3.0
+      disagreement_low: 0.5
+      disagreement_high: 1.5
+    judge_persona: strict_intent
+    jury_personas: [strict_intent, diverse_intent]
+
+  qa_v1:
+    task_type: qa
+    validators: [schema, rules, dedup, rubric_llm, jury]
+    batch_size: 256
+    jury_score_band: [3.0, 3.8]
+    decision_policy:
+      min_keep_score: 3.8
+      min_review_score: 3.0
+      disagreement_low: 0.5
+      disagreement_high: 1.5
+    judge_persona: qa_grounded
+    jury_personas: [qa_grounded, comparative]
+
+  extraction_v1:
+    task_type: extraction
+    validators: [schema, rules, dedup, rubric_llm]
+    batch_size: 256
+    decision_policy:
+      min_keep_score: 3.8
+      min_review_score: 3.0
+      disagreement_low: 0.5
+      disagreement_high: 1.5
+

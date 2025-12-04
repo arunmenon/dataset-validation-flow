@@ -1,0 +1,23 @@
+task_type: qa
+dimensions:
+  correctness:
+    weight: 0.4
+    description: "Factually correct wrt prompt/context."
+  relevance:
+    weight: 0.2
+    description: "On-topic; no hallucinations."
+  clarity:
+    weight: 0.2
+    description: "Clear and understandable."
+  style:
+    weight: 0.1
+    description: "Follows style/tone instructions."
+  annotation_quality:
+    weight: 0.1
+    description: "Labels/annotations consistent."
+scoring:
+  scale_min: 0
+  scale_max: 5
+  thresholds:
+    keep_min: 3.8
+    review_min: 3.0

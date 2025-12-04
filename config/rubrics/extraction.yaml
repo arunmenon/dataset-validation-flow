@@ -1,0 +1,20 @@
+task_type: extraction
+dimensions:
+  format_validity:
+    weight: 0.3
+    description: "Output is valid JSON and matches expected keys/types."
+  completeness:
+    weight: 0.3
+    description: "All required fields are present and populated."
+  accuracy:
+    weight: 0.3
+    description: "Values are correctly extracted from prompt/context."
+  annotation_quality:
+    weight: 0.1
+    description: "Annotations/notes consistent."
+scoring:
+  scale_min: 0
+  scale_max: 5
+  thresholds:
+    keep_min: 3.8
+    review_min: 3.0
